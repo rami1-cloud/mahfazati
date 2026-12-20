@@ -32,7 +32,7 @@ jobs:
       - name: Create Capacitor Android project
         run: |
           npm init -y
-          npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/filesystem @capacitor/share
+          npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 @capacitor/filesystem@7 @capacitor/share@7
           npx cap init "محفظتي" com.mahfazati.app --web-dir www
           npx cap add android
           npx cap sync android
