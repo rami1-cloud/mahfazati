@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'mahfazati-v1';
+const CACHE_NAME = 'mahfazati-v2';
 
 const FILES = [
   './',
