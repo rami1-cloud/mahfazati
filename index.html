@@ -341,6 +341,13 @@ document.getElementById('date').value=localDate();
 document.getElementById('filterDate').value=localDate();
 document.getElementById('month').value=currentMonth();
 render();
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .catch(error => console.log(error));
+  });
+}
 </script>
 </body>
 </html>
